@@ -11,7 +11,7 @@
 * Users can view their friends list and incoming friend requests. (READ)
 * Users can either accept or delete incoming friend requests. (CREATE/DELETE)
 
-3. Challenges
+3. Challenges (CRUD)
 * Users can create new challenges for their friends. (CREATE)
 * Users can view the challenges they have sent to friends. (READ)
 * Users can delete the word challenges they have sent to friends. (DELETE)
