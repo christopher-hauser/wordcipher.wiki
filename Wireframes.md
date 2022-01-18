@@ -11,7 +11,7 @@
 ## Users Page
 ![Users Page](https://i.imgur.com/3tODn0c.jpeg)
 ## Friends List
-![Friends List](https://i.imgur.com/cziL7uS.jpeg)
+![Friends List](https://i.imgur.com/6EJqi6o.jpg)
 ## Profile Page
 ![Profile Page](https://i.imgur.com/ivU3aVf.jpeg)
 ## Send Word Form
