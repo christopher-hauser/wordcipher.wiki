@@ -29,8 +29,8 @@
 | word | string(5)    | not null |
 | status | string | not null |
 
-*`challengerId` references `users` table
-*`recipientId` references `users` table
+* `challengerId` references `users` table
+* `recipientId` references `users` table
 
 ## `lists`
 
@@ -40,7 +40,7 @@
 | userId | integer | not null         |
 | name | string    | not null |
 
-*`userId` references `users` table
+* `userId` references `users` table
 
 ## `words`
 
@@ -51,8 +51,8 @@
 | listId | integer | not null |
 | word | string(5)    | not null |
 
-*`userId` references `users` table
-*`listId` references `lists` table
+* `userId` references `users` table
+* `listId` references `lists` table
 
 ## `completedGames`
 
@@ -65,5 +65,8 @@
 | attempts | integer | not null | 
 | win| boolean | not null | 
 | pointsAwarded | integer | not null |
+
+* `userId` references `users` table
+* `challengerId` references `users` table
 
 
