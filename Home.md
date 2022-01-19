@@ -4,4 +4,5 @@ Welcome to the Wordcipher wiki!
 
  - [Feature List](./Feature-List)
  - [Database Schema](./Database-Schema)
+ - [User Stories](./User-Stories)
  - [Wireframes](./Wireframes)
